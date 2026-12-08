@@ -39,13 +39,13 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@stellar/stellar-sdk": "^17.4.0",
+    "@stellar/stellar-sdk": "^17.5.0",
     "commander": "^14.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.15.0",
     "ajv": "^8.20.0",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "typescript": "^5.8.3"
   }
 }
